@@ -13,7 +13,7 @@ public class TestCar {
         Car car = new Car();
 
         //Metod för att lägga till registeringsnummer (t.ex. OMX123)
-        String regNumber = "OMX123";
+        String regNumber = "OMX125";
         car.setRegNumber(regNumber);
 
         //Hämta registeringsnummer (spara som faktiskt resultat)
