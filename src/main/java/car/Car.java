@@ -7,7 +7,7 @@ public class Car {
 
 
     public void setRegNumber(String regNumber) {
-        this.regNumber = regNumber;
+        this.regNumber = regNumber + " ett fel";
     }
 
     public String getRegNumber() {
